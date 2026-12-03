@@ -19,6 +19,11 @@
     padding: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+}
+
 body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     background-color: var(--bg-color);
@@ -28,46 +33,71 @@ body {
     overflow-x: hidden;
 }
 
+/* ------------------ */
+/* Top Navigation     */
+/* ------------------ */
+.top-nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background-color: rgba(5, 5, 5, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+}
+
+.top-nav-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 1.35rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.brand-name {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    color: var(--text-color);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: var(--transition);
+}
+
+.brand-name:hover {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-links a {
+    font-size: 0.78rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
 .minimal-wrapper {
     max-width: 860px;
     margin: 0 auto;
-    padding: 10rem 2rem;
+    padding: 4.5rem 2rem 8rem;
     display: flex;
     flex-direction: column;
-    gap: 7rem;
-}
-
-/* ------------------ */
-/* Header / Intro     */
-/* ------------------ */
-.intro-container {
-    display: flex;
-    flex-direction: column;
-    gap: 0.85rem;
-}
-
-.name-title {
-    font-family: 'Inter', sans-serif;
-    font-size: 3.8rem;
-    font-weight: 300;
-    letter-spacing: -0.04em;
-    line-height: 1.1;
-    color: var(--text-color);
-}
-
-.college-subtitle {
-    font-size: 0.92rem;
-    font-weight: 500;
-    color: var(--primary);
-    text-transform: uppercase;
-    letter-spacing: 0.18em;
-}
-
-.role-subtitle {
-    font-size: 0.95rem;
-    font-weight: 400;
-    color: var(--text-muted);
-    letter-spacing: -0.01em;
+    gap: 6rem;
 }
 
 /* ------------------ */
@@ -134,10 +164,56 @@ body {
 .work-action, 
 .work-action-offline, 
 .work-action-tag,
-.work-date {
+.work-date,
+.work-actions-group {
     grid-column: 3;
     position: relative;
     z-index: 2;
+}
+
+/* Works Row Layout (Name | Descriptor | Visit Links) */
+.works-row {
+    grid-template-columns: 270px 1fr auto;
+    gap: 1.5rem;
+}
+
+.work-name {
+    grid-column: 1;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    color: var(--text-color);
+    position: relative;
+    z-index: 2;
+}
+
+.work-desc {
+    grid-column: 2;
+    font-size: 0.95rem;
+    font-weight: 400;
+    color: var(--text-muted);
+    letter-spacing: -0.01em;
+    position: relative;
+    z-index: 2;
+}
+
+.work-actions-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.45rem;
+}
+
+.work-actions-group .work-action {
+    grid-column: auto;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.work-actions-group .work-action:hover {
+    color: var(--primary);
+    transform: translateX(6px);
 }
 
 /* Hover Background Logo Watermark */
@@ -241,16 +317,29 @@ body {
 /* Responsive Design  */
 /* ------------------ */
 @media (max-width: 768px) {
+    .top-nav-inner {
+        padding: 1.1rem 1.5rem;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+
+    .nav-links {
+        gap: 1.15rem;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 0.72rem;
+        letter-spacing: 0.1em;
+    }
+
     .minimal-wrapper {
-        padding: 6rem 1.5rem;
+        padding: 3.5rem 1.5rem 6rem;
         gap: 4.5rem;
     }
     
-    .name-title {
-        font-size: 2.75rem;
-    }
-    
-    .work-item {
+    .work-item,
+    .works-row {
         grid-template-columns: 1fr;
         gap: 0.6rem;
         padding: 1.5rem 0;
@@ -258,13 +347,17 @@ body {
     
     .work-meta,
     .work-title,
+    .work-name,
+    .work-desc,
     .work-action, 
     .work-action-offline, 
     .work-action-tag,
-    .work-date {
+    .work-date,
+    .work-actions-group {
         grid-column: 1;
         text-align: left;
         justify-self: start;
+        align-items: flex-start;
     }
     
     .work-item:not(.offline):not(.non-interactive):hover {

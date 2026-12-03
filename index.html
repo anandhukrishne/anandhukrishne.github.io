@@ -17,51 +17,48 @@
 
     <link rel="icon" type="image/x-icon" href="images/Group 5.png" />
     
-    <link href="ASSETS/css/style.css?v=2.1" rel="stylesheet" />
+    <link href="ASSETS/css/style.css?v=3.0" rel="stylesheet" />
 </head>
 
 <body>
-    <main class="minimal-wrapper">
-        <header class="intro-container">
-            <h1 class="name-title">AnandhuKrishne Kurup</h1>
-            <p class="college-subtitle">Indian Institute of Information Technology Kottayam</p>
-            <p class="role-subtitle">Full-Stack Developer, UI/UX &amp; Creative Designing &middot; Cyber Security &rsquo;29</p>
-        </header>
+    <header class="top-nav">
+        <div class="top-nav-inner">
+            <a href="#" class="brand-name">AnandhuKrishne Kurup</a>
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="#works">Works</a>
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
 
-        <section class="works-section">
+    <main class="minimal-wrapper">
+        <section id="works" class="works-section">
             <h2 class="section-heading">Works</h2>
             <div class="works-list">
-                <a href="https://praash.anandhukrishne.tech" target="_blank" rel="noopener noreferrer" class="work-item">
-                    <span class="work-meta">01 / Store Front</span>
-                    <span class="work-title">Praash Customer Store Front</span>
-                    <span class="work-action">Launch &rarr;</span>
+                <a href="https://theopenbrief.anandhukrishne.tech" target="_blank" rel="noopener noreferrer" class="work-item works-row">
+                    <span class="work-name">TheOpenBrief</span>
+                    <span class="work-desc">News Digest site</span>
+                    <span class="work-action">visit &rarr;</span>
+                </a>
+
+                <div class="work-item works-row praash-row">
+                    <span class="work-name">Praash Admin &amp; Storefront</span>
+                    <span class="work-desc">Boutique</span>
+                    <div class="work-actions-group">
+                        <a href="https://praashadmin.anandhukrishne.tech" target="_blank" rel="noopener noreferrer" class="work-action">visit (admin) &rarr;</a>
+                        <a href="https://praash.anandhukrishne.tech" target="_blank" rel="noopener noreferrer" class="work-action">visit (store) &rarr;</a>
+                    </div>
                     <div class="work-hover-bg">
                         <img src="images/praash-logo.jpg" alt="" class="work-hover-logo" width="80" height="80" style="width: 80px; height: 80px; object-fit: contain;" />
                     </div>
-                </a>
-
-                <a href="https://praashadmin.anandhukrishne.tech" target="_blank" rel="noopener noreferrer" class="work-item">
-                    <span class="work-meta">02 / Admin Suite</span>
-                    <span class="work-title">Praash Admin Portal</span>
-                    <span class="work-action">Launch &rarr;</span>
-                    <div class="work-hover-bg">
-                        <img src="images/praash-icon.jpeg" alt="" class="work-hover-logo" width="80" height="80" style="width: 80px; height: 80px; object-fit: contain;" />
-                    </div>
-                </a>
-
-                <div class="work-item offline">
-                    <span class="work-meta">03 / Form Engine</span>
-                    <span class="work-title">Raamanuj Form Systems</span>
-                    <span class="work-action-offline">Currently Offline</span>
-                    <div class="work-hover-bg">
-                        <img src="images/RSAS logo.png" alt="" class="work-hover-logo" width="80" height="80" style="width: 80px; height: 80px; object-fit: contain;" />
-                    </div>
                 </div>
 
-                <a href="https://45studios.anandhukrishne.tech" target="_blank" rel="noopener noreferrer" class="work-item">
-                    <span class="work-meta">04 / Brand Hub</span>
-                    <span class="work-title">45STUDIOS</span>
-                    <span class="work-action">Launch &rarr;</span>
+                <a href="https://45studios.anandhukrishne.tech" target="_blank" rel="noopener noreferrer" class="work-item works-row">
+                    <span class="work-name">45STUDIOS</span>
+                    <span class="work-desc">Brand Hub</span>
+                    <span class="work-action">visit &rarr;</span>
                     <div class="work-hover-bg">
                         <img src="images/wht_no_bg45_logo.svg" alt="" class="work-hover-logo" width="80" height="80" style="width: 80px; height: 80px; object-fit: contain;" />
                     </div>
@@ -69,37 +66,8 @@
             </div>
         </section>
 
-        <section class="works-section">
-            <h2 class="section-heading">Focus &amp; Background</h2>
-            <div class="works-list">
-                <div class="work-item non-interactive">
-                    <span class="work-meta">Creative</span>
-                    <span class="work-title">Graphic Design, UI/UX &amp; Creative Systems</span>
-                    <span class="work-action-tag">Core Skill</span>
-                </div>
-
-                <div class="work-item non-interactive">
-                    <span class="work-meta">Systems</span>
-                    <span class="work-title">Game Development, C++ &amp; Full-Stack Architecture</span>
-                    <span class="work-action-tag">Core Skill</span>
-                </div>
-
-                <div class="work-item lang-item non-interactive">
-                    <span class="work-meta">Languages</span>
-                    <div class="lang-bar-container">
-                        <span class="lang-segment" data-char="e" style="--hover-color: #e0b0ff;">English</span>
-                        <span class="lang-segment" data-char="മ" style="--hover-color: #98ff98;">Malayalam</span>
-                        <span class="lang-segment" data-char="ह" style="--hover-color: #ffb347;">Hindi</span>
-                        <span class="lang-segment" data-char="ગ" style="--hover-color: #87ceeb;">Gujarati</span>
-                        <span class="lang-segment" data-char="த" style="--hover-color: #f08080;">Tamil</span>
-                    </div>
-                    <span class="lang-char-display"></span>
-                </div>
-            </div>
-        </section>
-
-        <section class="works-section">
-            <h2 class="section-heading">Volunteering and Experiences</h2>
+        <section id="experience" class="works-section">
+            <h2 class="section-heading">Experience</h2>
             <div class="works-list">
                 <div class="work-item non-interactive">
                     <span class="work-meta">TinkerHub IIIT-K</span>
@@ -127,8 +95,37 @@
             </div>
         </section>
 
-        <section class="works-section">
-            <h2 class="section-heading">Get in Touch</h2>
+        <section id="skills" class="works-section">
+            <h2 class="section-heading">Skills</h2>
+            <div class="works-list">
+                <div class="work-item non-interactive">
+                    <span class="work-meta">Creative</span>
+                    <span class="work-title">Graphic Design, UI/UX &amp; Creative Systems</span>
+                    <span class="work-action-tag">Core Skill</span>
+                </div>
+
+                <div class="work-item non-interactive">
+                    <span class="work-meta">Systems</span>
+                    <span class="work-title">Game Development, C++ &amp; Full-Stack Architecture</span>
+                    <span class="work-action-tag">Core Skill</span>
+                </div>
+
+                <div class="work-item lang-item non-interactive">
+                    <span class="work-meta">Languages</span>
+                    <div class="lang-bar-container">
+                        <span class="lang-segment" data-char="e" style="--hover-color: #e0b0ff;">English</span>
+                        <span class="lang-segment" data-char="മ" style="--hover-color: #98ff98;">Malayalam</span>
+                        <span class="lang-segment" data-char="ह" style="--hover-color: #ffb347;">Hindi</span>
+                        <span class="lang-segment" data-char="ગ" style="--hover-color: #87ceeb;">Gujarati</span>
+                        <span class="lang-segment" data-char="த" style="--hover-color: #f08080;">Tamil</span>
+                    </div>
+                    <span class="lang-char-display"></span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="works-section">
+            <h2 class="section-heading">Contact</h2>
             <div class="works-list">
                 <a href="mailto:anandhukrishne@gmail.com" class="work-item social-item email">
                     <span class="work-meta">Email</span>
