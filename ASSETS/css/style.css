@@ -45,9 +45,9 @@ body {
 }
 
 .site-header-inner {
-    max-width: 1040px;
+    max-width: 1280px;
     margin: 0 auto;
-    padding: 1.25rem 2.25rem;
+    padding: 1.25rem 2.5rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -92,9 +92,9 @@ body {
 /* Main Container     */
 /* ------------------ */
 .portfolio-main {
-    max-width: 1040px;
+    max-width: 1280px;
     margin: 0 auto;
-    padding: 4rem 2.25rem 7rem;
+    padding: 4rem 2.5rem 7rem;
     display: flex;
     flex-direction: column;
     gap: 5.5rem;
@@ -352,8 +352,42 @@ body {
     --social-color: #ffffff;
 }
 
+.row-action-offline {
+    grid-column: 3;
+    position: relative;
+    z-index: 2;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    text-align: right;
+}
+
+.offline-row {
+    cursor: not-allowed;
+    opacity: 0.45;
+}
+
+.social-logo {
+    grid-column: 3;
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    justify-self: end;
+    color: var(--muted);
+    transition: var(--ease);
+}
+
 .social-row:hover {
     border-bottom-color: var(--social-color) !important;
+}
+
+.social-row:hover .social-logo {
+    color: var(--social-color);
+    transform: translateX(4px);
 }
 
 /* ------------------ */
@@ -393,6 +427,8 @@ body {
     .row-primary,
     .row-secondary,
     .row-action,
+    .row-action-offline,
+    .social-logo,
     .row-tag,
     .row-date,
     .row-actions-stack,
